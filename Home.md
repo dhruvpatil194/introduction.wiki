@@ -1,4 +1,4 @@
-## Group mentor=B G Koujalagi
+## Group mentor:B G Koujalagi
 
 ***
 
